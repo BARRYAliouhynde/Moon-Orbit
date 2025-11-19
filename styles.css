@@ -1,0 +1,65 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+
+  body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #0a0a1a;
+  }
+
+  .space {
+      position: relative;
+      width: 200px;
+      height: 200px;
+  }
+
+  .earth {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #4a90e2;
+      border-radius: 50%;
+      box-shadow: 0 0 20px rgba(74, 144, 226, 0.5);
+  }
+
+  .orbit {
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+      border-radius: 50%;
+      animation: orbit 5s linear infinite;
+  }
+
+  .moon {
+      position: absolute;
+      width: 30px;
+      height: 30px;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #c0c0c0;
+      border-radius: 50%;
+      box-shadow: 0 0 10px rgba(192, 192, 192, 0.5);
+  }
+
+  @keyframes orbit {
+      from {
+          transform: translate(-50%, -50%) rotate(0deg);
+      }
+
+      to {
+          transform: translate(-50%, -50%) rotate(360deg);
+      }
+  }
